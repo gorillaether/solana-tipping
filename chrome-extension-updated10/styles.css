@@ -1,0 +1,66 @@
+/* Tip Button Styles */
+.solana-tip-btn {
+  background: linear-gradient(135deg, #14F195, #9945FF);
+  border: none;
+  border-radius: 20px;
+  padding: 6px 12px;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 8px;
+  transition: all 0.2s ease;
+  z-index: 9999;
+  position: relative;
+}
+
+.solana-tip-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(153, 69, 255, 0.3);
+}
+
+.solana-tip-btn:active {
+  transform: scale(0.98);
+}
+
+.sol-icon {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Platform-specific adjustments */
+/* Twitter/X */
+[data-testid="UserName"] .solana-tip-btn {
+  margin-left: 12px;
+  font-size: 11px;
+  padding: 4px 8px;
+}
+
+/* Instagram */
+.solana-tip-btn[data-platform="instagram"] {
+  margin-top: 8px;
+  display: block;
+  width: fit-content;
+}
+
+/* YouTube */
+#text.ytd-channel-name ~ .solana-tip-btn {
+  margin-left: 16px;
+}
+
+/* TikTok */
+[data-e2e="user-title"] ~ .solana-tip-btn {
+  margin-left: 12px;
+  margin-top: 8px;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  .solana-tip-btn {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+}

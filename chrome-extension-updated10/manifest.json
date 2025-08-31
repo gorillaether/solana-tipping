@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "Solana Social Tipper",
+  "version": "1.0.0",
+  "description": "Tip social media influencers with Solana directly on their profiles",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://twitter.com/*",
+    "https://x.com/*",
+    "https://instagram.com/*",
+    "https://youtube.com/*",
+    "https://www.youtube.com/*",
+    "https://www.tiktok.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://twitter.com/*",
+        "https://x.com/*",
+        "https://instagram.com/*",
+        "https://youtube.com/*",
+        "https://www.youtube.com/*",
+        "https://www.tiktok.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["solana-web3.min.js"],
+      "matches": [
+        "https://twitter.com/*",
+        "https://x.com/*", 
+        "https://instagram.com/*",
+        "https://youtube.com/*",
+        "https://www.youtube.com/*",
+        "https://www.tiktok.com/*"
+      ]
+    }
+  ]
+}
